@@ -7,7 +7,7 @@ class Tracker:
         self.expenses=[]
         self.habits=[]
         self.quotes=["Stay consistent!", "Every day counts.", "Small steps lead to big results!"]
-        self.load_data()
+        #self.load_data()
 
     
     def add_expense(self):
@@ -32,8 +32,6 @@ class Tracker:
         status=input("Enter the status of the habit(done/skipped):")
         hab=Habit(date,name,status)
         self.habits.append(hab)
-
-    def 
 
 
         
