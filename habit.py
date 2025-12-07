@@ -4,7 +4,7 @@ class Habit:
         self.name=name
         self.status=status
     def habit_dict(self):
-        r={"DATE":self.date,"NAME":self.name,"STATUS":self.status}
+        r={"Date":self.date,"Habit":self.name,"Status":self.status}
         return r
 if __name__=="__main__":
     o1=Habit("10-12-2025","Drawing","completed")

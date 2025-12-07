@@ -4,7 +4,7 @@ class Expense:
         self.category=category
         self.amount=amount
     def expense_dict(self):
-        r={"DATE":self.date,"CATEGORY":self.category,"AMOUNT":self.amount}
+        r={"Date":self.date,"Category":self.category,"Amount":self.amount}
         return r
 if __name__=="__main__":
     o1=Expense("12-10-2025","Shopping",4500)
